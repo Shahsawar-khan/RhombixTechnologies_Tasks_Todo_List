@@ -1,0 +1,172 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* ===========================
+   Global Styles
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    margin:60px auto;
+}
+
+.todo-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.todo-card h1{
+    text-align:center;
+    color:#2563eb;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.todo-card p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.task-form{
+    display:flex;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.task-input{
+    flex:1;
+    padding:15px 18px;
+    border:2px solid #dbe4ff;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+.task-input:focus{
+    border-color:#2563eb;
+}
+
+.add-btn{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:15px 24px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.add-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.success-message{
+    background:#d1fae5;
+    color:#065f46;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:20px;
+    text-align:center;
+    font-weight:500;
+}
+
+/* ===========================
+   Task List
+=========================== */
+
+.task-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f8f9fc;
+    padding:15px 20px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.task-item span{
+    font-size:16px;
+    font-weight:500;
+}
+
+.task-actions{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.edit-btn{
+    background:#f59e0b;
+    color:#fff;
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:#fff;
+    border:none;
+    padding:8px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.no-task{
+    text-align:center;
+    color:#777;
+    margin-top:20px;
+}
+
+.empty-state{
+    text-align:center;
+    padding:35px 20px;
+    border:2px dashed #d6d6d6;
+    border-radius:12px;
+    background:#fafafa;
+}
+
+.empty-state h3{
+    color:#444;
+    margin-bottom:10px;
+}
+
+.empty-state p{
+    color:#777;
+    margin:0;
+}
